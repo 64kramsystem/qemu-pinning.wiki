@@ -1,6 +1,6 @@
 # saverio's 
 
--smp sockets=1,cores=4,threads=2
+-smp sockets=1,cores=4,threads=2  
 -vcpu vcpunum=0,affinity=0 -vcpu vcpunum=1,affinity=1 -vcpu vcpunum=2,affinity=2 -vcpu vcpunum=3,affinity=3
 
 processor : 0
@@ -29,7 +29,7 @@ core id   : 3
 
 # user's
 
--smp sockets=1,cores=18,threads=2
+-smp sockets=1,cores=18,threads=2  
 -vcpu vcpunum=0,affinity=0 ... -vcpu vcpunum=17,affinity=17
 
 processor : 0
